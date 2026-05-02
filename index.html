@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App 🌤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-container">
+        <h1>Weather App 🌤️</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-btn">Search</button>
+            <button id="location-btn" title="Use Current Location">📍</button>
+        </div>
+        
+        <p id="error-message" style="display: none; color: #ff4d4d; font-weight: bold; margin-bottom: 10px;">
+            City not found. Please try again!
+        </p>
+
+        <div id="weather-display" style="display: none;">
+            <h2 id="city-name"></h2>
+            <h1 id="temperature"></h1>
+            <h3 id="condition"></h3>
+            <p id="humidity"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #87CEEB;
+    background-image: url('https://images.unsplash.com/photo-1580193769210-b8d1c049a7d9?q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    transition: background-image 0.8s ease-in-out;
+}
+
+.weather-container {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 380px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.search-box {
+    margin: 20px 0;
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    padding: 12px;
+    flex: 1;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+#location-btn {
+    background-color: #28a745;
+    font-size: 18px;
+}
+
+#location-btn:hover {
+    background-color: #1e7e34;
+}
+
+#city-name {
+    margin-top: 15px;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+#temperature {
+    font-size: 60px;
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+#condition {
+    font-size: 20px;
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
